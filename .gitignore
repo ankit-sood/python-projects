@@ -1,0 +1,7 @@
+/llm-cv-generator/.idea
+/llm-cv-generator/app/__pycache__
+/llm-cv-generator/app/extraction/__pycache__
+/llm-cv-generator/app/generation/__pycache__
+/llm-cv-generator/app/llm/__pycache__
+/llm-cv-generator/app/models/__pycache__
+/llm-cv-generator/app/utils/__pycache__

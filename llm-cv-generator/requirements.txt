@@ -1,0 +1,11 @@
+langchain
+langchain-community
+ollama
+pydantic
+pdfplumber
+python-docx
+jinja2
+pypandoc
+tqdm
+
+markdown-pdf

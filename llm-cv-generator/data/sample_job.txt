@@ -1,0 +1,16 @@
+Backend Software Engineer
+
+Company: Walmart
+
+Responsibilities:
+- Build scalable backend services
+- Work with distributed systems
+- Collaborate with product teams
+
+Qualifications:
+- Strong Java or Python skills
+- Experience with distributed systems
+- Knowledge of Kafka or messaging systems
+
+Preferred:
+- Experience with cloud infrastructure
